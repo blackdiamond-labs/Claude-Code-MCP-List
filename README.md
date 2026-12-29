@@ -247,7 +247,7 @@ A demonstration project for the `claude-test` CLI framework showcasing intellige
 [![Stars](https://img.shields.io/github/stars/blackdiamond-labs/scalebrowser-mcp?style=social)](https://github.com/blackdiamond-labs/scalebrowser-mcp)
 [![Last Commit](https://img.shields.io/github/last-commit/blackdiamond-labs/scalebrowser-mcp)](https://github.com/blackdiamond-labs/scalebrowser-mcp)
 
-Scalebrowser is self-hosted browser infrastructure for AI agents. It gives each agent a persistent, isolated identity, keeps logins and passkeys intact, handles captchas and verification, and runs on hardware you control.
+Scalebrowser is browser automation, built for the agentic era. Put AI agents and workflows to work on any website, in real browser profiles on your own PC. Each profile stays signed in, keeps its own cookies and proxy, solves captchas and moves like a person. Agents log in without ever seeing your passwords. Build workflows from 89 blocks, or let your agent build them. Works with Claude, Cursor, ChatGPT and any MCP client. Start free with 3 profiles.
 
 ---
 
